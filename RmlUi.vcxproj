@@ -75,7 +75,7 @@
     <ClCompile>
       <PrecompiledHeader>NotUsing</PrecompiledHeader>
       <WarningLevel>Level3</WarningLevel>
-      <PreprocessorDefinitions>RMLUI_STATIC_LIB;RMLUI_NO_FONT_INTERFACE_DEFAULT;RMLUI_NO_DEFAULT_RENDER_INTERFACE;RMLUI_LOTTIE_PLUGIN;RMLUI_SVG_PLUGIN;LUNASVG_BUILD_STATIC;PLUTOVG_BUILD_STATIC;_CRT_SECURE_NO_WARNINGS;_DEBUG;RMLUI_DEBUG;RLOTTIE_STATIC;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <PreprocessorDefinitions>STK_ENGINE_VERSION_MAJOR=0;STK_ENGINE_VERSION_MINOR=9;STK_ENGINE_VERSION_PATCH=0;STK_ENGINE_VERSION_STRING="0.9.0";RMLUI_STATIC_LIB;RMLUI_NO_FONT_INTERFACE_DEFAULT;RMLUI_NO_DEFAULT_RENDER_INTERFACE;RMLUI_LOTTIE_PLUGIN;RMLUI_SVG_PLUGIN;LUNASVG_BUILD_STATIC;PLUTOVG_BUILD_STATIC;_CRT_SECURE_NO_WARNINGS;_DEBUG;RMLUI_DEBUG;RLOTTIE_STATIC;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <AdditionalIncludeDirectories>Include;Source;..\msdf-atlas-gen\msdfgen\freetype\include;..\msdf-atlas-gen\msdfgen\freetype\include\freetype;Dependencies\rlottie\inc;Dependencies\lunasvg\include;Dependencies\lua-5.4.2\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
       <Optimization>Disabled</Optimization>
@@ -95,7 +95,7 @@
     <ClCompile>
       <PrecompiledHeader>NotUsing</PrecompiledHeader>
       <WarningLevel>Level3</WarningLevel>
-      <PreprocessorDefinitions>RMLUI_STATIC_LIB;RMLUI_NO_FONT_INTERFACE_DEFAULT;RMLUI_NO_DEFAULT_RENDER_INTERFACE;RMLUI_LOTTIE_PLUGIN;RMLUI_SVG_PLUGIN;LUNASVG_BUILD_STATIC;PLUTOVG_BUILD_STATIC;RLOTTIE_STATIC;_CRT_SECURE_NO_WARNINGS;NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <PreprocessorDefinitions>STK_ENGINE_VERSION_MAJOR=0;STK_ENGINE_VERSION_MINOR=9;STK_ENGINE_VERSION_PATCH=0;STK_ENGINE_VERSION_STRING="0.9.0";RMLUI_STATIC_LIB;RMLUI_NO_FONT_INTERFACE_DEFAULT;RMLUI_NO_DEFAULT_RENDER_INTERFACE;RMLUI_LOTTIE_PLUGIN;RMLUI_SVG_PLUGIN;LUNASVG_BUILD_STATIC;PLUTOVG_BUILD_STATIC;RLOTTIE_STATIC;_CRT_SECURE_NO_WARNINGS;NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <AdditionalIncludeDirectories>Include;Source;..\msdf-atlas-gen\msdfgen\freetype\include;..\msdf-atlas-gen\msdfgen\freetype\include\freetype;Dependencies\rlottie\inc;Dependencies\lunasvg\include;Dependencies\lua-5.4.2\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <Optimization>Full</Optimization>
       <FunctionLevelLinking>true</FunctionLevelLinking>
@@ -119,7 +119,7 @@
     <ClCompile>
       <PrecompiledHeader>NotUsing</PrecompiledHeader>
       <WarningLevel>Level3</WarningLevel>
-      <PreprocessorDefinitions>RMLUI_STATIC_LIB;RMLUI_NO_FONT_INTERFACE_DEFAULT;RMLUI_NO_DEFAULT_RENDER_INTERFACE;RMLUI_LOTTIE_PLUGIN;RMLUI_SVG_PLUGIN;LUNASVG_BUILD_STATIC;PLUTOVG_BUILD_STATIC;RLOTTIE_STATIC;_CRT_SECURE_NO_WARNINGS;NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <PreprocessorDefinitions>STK_ENGINE_VERSION_MAJOR=0;STK_ENGINE_VERSION_MINOR=9;STK_ENGINE_VERSION_PATCH=0;STK_ENGINE_VERSION_STRING="0.9.0";RMLUI_STATIC_LIB;RMLUI_NO_FONT_INTERFACE_DEFAULT;RMLUI_NO_DEFAULT_RENDER_INTERFACE;RMLUI_LOTTIE_PLUGIN;RMLUI_SVG_PLUGIN;LUNASVG_BUILD_STATIC;PLUTOVG_BUILD_STATIC;RLOTTIE_STATIC;_CRT_SECURE_NO_WARNINGS;NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <AdditionalIncludeDirectories>Include;Source;..\msdf-atlas-gen\msdfgen\freetype\include;..\msdf-atlas-gen\msdfgen\freetype\include\freetype;Dependencies\rlottie\inc;Dependencies\lunasvg\include;Dependencies\lua-5.4.2\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <DebugInformationFormat>None</DebugInformationFormat>
       <Optimization>Full</Optimization>
